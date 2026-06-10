@@ -1,0 +1,1728 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <base target="_self" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrendLift | Producție Video Profesională</title>
+    <meta
+      name="description"
+      content="TrendLift — Producție video profesională: YouTube, reclame cinematice, music videos, scurtmetraje și conținut pentru Social Media."
+    />
+    <meta
+      name="keywords"
+      content="productie video, videografie, editor video, VFX, reclame cinematice, youtube, music videos, scurtmetraje, social media"
+    />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://trendlift.marketing/" />
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="ro" href="https://trendlift.marketing/" />
+    <link rel="alternate" hreflang="en-GB" href="https://trendlift.marketing/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://trendlift.marketing/en/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://trendlift.marketing/" />
+    <meta property="og:title" content="TrendLift | Producție Video Profesională" />
+    <meta property="og:description" content="TrendLift — Producție video profesională: YouTube, reclame cinematice, music videos, scurtmetraje și conținut pentru Social Media." />
+    <meta property="og:image" content="https://i.postimg.cc/sDxQmj4Z/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="ro_RO" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:site_name" content="TrendLift" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TrendLift | Producție Video Profesională" />
+    <meta name="twitter:description" content="TrendLift — Producție video profesională: YouTube, reclame cinematice, music videos, scurtmetraje și conținut pentru Social Media." />
+    <meta name="twitter:image" content="https://i.postimg.cc/sDxQmj4Z/og-image.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Firebase (COMPAT) - ORDER MATTERS -->
+    <script defer src="/__/firebase/12.8.0/firebase-app-compat.js"></script>
+    <script defer src="/__/firebase/12.8.0/firebase-storage-compat.js"></script>
+    <script defer src="/__/firebase/12.8.0/firebase-analytics-compat.js"></script>
+    <script defer src="/__/firebase/12.8.0/firebase-performance-compat.js"></script>
+
+    <!-- Firebase init (Hosting auto-config) -->
+    <script defer src="/__/firebase/init.js"></script>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- app.js (după init) -->
+    <script defer src="app.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "tl-black": "#0a0a0a",
+              "tl-gray": "#1a1a1a",
+              "tl-dark": "#121212",
+              "tl-purple": "#7853a0",
+              "tl-orange": "#d88f1d",
+              "tl-white": "#ffffff",
+            },
+            fontFamily: {
+              montserrat: ["Montserrat", "sans-serif"],
+            },
+            animation: {
+              "fade-in": "fadeIn 1s ease-in-out",
+              "slide-up": "slideUp 0.8s ease-out",
+            },
+            keyframes: {
+              fadeIn: { "0%": { opacity: "0" }, "100%": { opacity: "1" } },
+              slideUp: {
+                "0%": { transform: "translateY(20px)", opacity: "0" },
+                "100%": { transform: "translateY(0)", opacity: "1" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://trendlift.marketing/#organization",
+          "name": "TrendLift",
+          "url": "https://trendlift.marketing/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://trendlift.marketing/Logo%208.png"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+40-775-012-916",
+            "contactType": "customer service",
+            "availableLanguage": ["Romanian", "English"]
+          },
+          "sameAs": [
+            "https://www.instagram.com/trendlift.we",
+            "https://www.tiktok.com/@trendlift.we"
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://trendlift.marketing/#service",
+          "name": "TrendLift — Producție Video",
+          "description": "Producție video profesională: reclame cinematice, music videos, scurtmetraje și conținut Social Media (Reels, TikTok, Shorts).",
+          "url": "https://trendlift.marketing/",
+          "provider": { "@id": "https://trendlift.marketing/#organization" },
+          "areaServed": "RO",
+          "serviceType": "Video Production",
+          "offers": [
+            { "@type": "Offer", "name": "Social Media & Reclame", "priceCurrency": "RON" },
+            { "@type": "Offer", "name": "Producție Video", "priceCurrency": "RON" },
+            { "@type": "Offer", "name": "Post-producție & Editare", "priceCurrency": "RON" },
+            { "@type": "Offer", "name": "Music Video", "priceCurrency": "RON" }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://trendlift.marketing/#webpage",
+          "url": "https://trendlift.marketing/",
+          "name": "TrendLift | Producție Video Profesională",
+          "description": "TrendLift — Producție video profesională: YouTube, reclame cinematice, music videos, scurtmetraje și conținut pentru Social Media.",
+          "inLanguage": "ro",
+          "isPartOf": { "@id": "https://trendlift.marketing/#organization" }
+        }
+      ]
+    }
+    </script>
+  </head>
+
+  <body class="bg-tl-black text-tl-white">
+    <!-- Navigation -->
+    <nav
+      class="fixed w-full z-50 bg-tl-black/90 backdrop-blur-sm py-4 border-b border-tl-gray/30"
+    >
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="flex justify-between items-center">
+          <a
+            href="#acasa"
+            class="flex items-center gap-3"
+            onclick="event.preventDefault(); scrollToTop();"
+            aria-label="TrendLift - Acasă"
+          >
+            <img
+              src="Logo 8.png"
+              alt="TrendLift Logo"
+              class="h-9 w-auto"
+              onerror="this.style.display = 'none'"
+            />
+          </a>
+
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="#acasa"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('acasa');"
+              >ACASĂ</a
+            >
+            <a
+              href="#portofoliu"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('portofoliu');"
+              >PORTOFOLIU</a
+            >
+            <a
+              href="#despre"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('despre');"
+              >DESPRE</a
+            >
+            <a
+              href="#servicii"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('servicii');"
+              >SERVICII</a
+            >
+            <a
+              href="#contact"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('contact');"
+              >CONTACT</a
+            >
+            <div class="flex items-center gap-1 border border-white/15 rounded-full overflow-hidden text-xs font-semibold">
+              <span class="px-3 py-1 bg-white/10 text-white">RO</span>
+              <a href="/en/" class="px-3 py-1 text-gray-400 hover:text-tl-orange transition-colors" title="English version">EN</a>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3 md:hidden">
+            <div class="flex items-center gap-0 border border-white/15 rounded-full overflow-hidden text-xs font-semibold">
+              <span class="px-3 py-1 bg-white/10 text-white">RO</span>
+              <a href="/en/" class="px-3 py-1 text-gray-400 hover:text-tl-orange transition-colors">EN</a>
+            </div>
+            <button
+              id="menuBtn"
+              class="text-tl-white hover:text-tl-orange"
+              aria-label="Deschide meniul"
+              aria-controls="mobileMenu"
+              aria-expanded="false"
+            >
+              <i class="fas fa-bars text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="md:hidden modal-hidden">
+        <div class="border-t border-tl-gray/30 mt-4">
+          <div class="container mx-auto px-4 py-4 space-y-3">
+            <a
+              href="#acasa"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('acasa'); closeMobileMenu();"
+              >ACASĂ</a
+            >
+            <a
+              href="#portofoliu"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('portofoliu'); closeMobileMenu();"
+              >PORTOFOLIU</a
+            >
+            <a
+              href="#despre"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('despre'); closeMobileMenu();"
+              >DESPRE</a
+            >
+            <a
+              href="#servicii"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('servicii'); closeMobileMenu();"
+              >SERVICII</a
+            >
+            <a
+              href="#contact"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('contact'); closeMobileMenu();"
+              >CONTACT</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section (FĂRĂ VIDEO) -->
+    <section
+      id="acasa"
+      class="hero-video relative min-h-[100svh] overflow-hidden"
+    >
+      <!-- Base background (fără video, doar gradient) -->
+      <div class="hero-base" aria-hidden="true"></div>
+
+      <!-- Animated geometric background -->
+      <canvas id="heroShapes" class="hero-shapes" aria-hidden="true"></canvas>
+
+      <!-- Overlay -->
+      <div class="absolute inset-0 hero-overlay"></div>
+      <div class="absolute inset-0 hero-noise pointer-events-none"></div>
+
+      <!-- Content -->
+      <div class="relative z-10 min-h-[100svh] flex items-center">
+        <div class="container mx-auto px-4 md:px-8">
+          <div class="mx-auto max-w-3xl text-center animate-fade-in">
+            <h1
+              class="hero-title text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-playfair font-bold mb-6 leading-snug"
+            >
+              Producție Video
+              <span class="hero-accent block mt-2 md:mt-3">PROFESIONALĂ</span>
+            </h1>
+
+            <p
+              class="text-base sm:text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed"
+            >
+              Suntem <b>TrendLift</b> — producem conținut video pentru
+              <b>Social Media</b>, <b>reclame cinematice</b>, <b>music videos</b>,
+              <b>YouTube</b> și <b>scurtmetraje</b>.
+            </p>
+
+            <div class="hero-cta-text">
+              <button
+                class="cta-link cta-primary"
+                onclick="scrollToSection('portofoliu')"
+              >
+                VEZI PORTOFOLIUL
+              </button>
+
+              <button
+                class="cta-link cta-secondary"
+                onclick="scrollToSection('contact')"
+              >
+                CERE O OFERTĂ
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce"
+      >
+        <a
+          href="#portofoliu"
+          onclick="event.preventDefault(); scrollToSection('portofoliu');"
+          aria-label="Scroll spre portofoliu"
+        >
+          <i
+            class="fas fa-chevron-down text-2xl text-tl-white/70 hover:text-tl-orange transition-colors"
+          ></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portofoliu" class="py-20 section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4 sr-title">
+            PORTOFOLIU
+            <span class="simple-text"> TrendLift </span>
+          </h2>
+          <p class="text-gray-400 max-w-2xl mx-auto sr sr-d1">
+            Selecție de proiecte: Reels (9:16), Reclame (16:9) și Music Videos.
+          </p>
+        </div>
+
+        <!-- ===================== -->
+        <!-- SOCIAL MEDIA (9:16) -->
+        <!-- ===================== -->
+        <div class="mb-14">
+          <div class="flex items-end justify-between gap-6 mb-6">
+            <h3 class="text-2xl md:text-3xl font-bold tracking-tight sr-title">
+              Social Media
+            </h3>
+            <div class="flex items-center gap-3">
+              <p class="text-gray-400 text-sm max-w-xl hidden md:block mr-4">
+                Reels / TikTok / Shorts — format vertical 9:16.
+              </p>
+              <button class="reel-carousel__btn" id="reelPrev" aria-label="Reels anterioare">
+                <i class="fas fa-chevron-left"></i>
+              </button>
+              <button class="reel-carousel__btn" id="reelNext" aria-label="Reels următoare">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="reel-carousel" id="reelCarousel">
+            <div class="reel-carousel__track" id="reelTrack">
+
+              <!-- s0 TrendLift Promo -->
+              <div class="reel-carousel__item sr-card sr-d1">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/Uyt8wKeGG1Y/maxresdefault.jpg" alt="TrendLift — Reclama Servicii (Animatie 3D After Effects)" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'Uyt8wKeGG1Y')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s0')" aria-label="Redă TrendLift Promo">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">TrendLift — Reclama Servicii</h4>
+                    <p class="text-gray-400 text-xs">Animație 3D • After Effects • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s7 Hatrick Lava Cake -->
+              <div class="reel-carousel__item sr-card sr-d1">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/_kytOaQdhTs/maxresdefault.jpg" alt="Hatrick Grill Cafe — Lava Cake" class="thumb-media" loading="lazy" onerror="thumbFallback(this, '_kytOaQdhTs')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s7')" aria-label="Redă Hatrick Lava Cake">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Hatrick Grill Cafe — Lava Cake</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s8 Hatrick Bar -->
+              <div class="reel-carousel__item sr-card sr-d2">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/lG-PNS-fitk/maxresdefault.jpg" alt="Hatrick Grill Cafe — Bar Promo" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'lG-PNS-fitk')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s8')" aria-label="Redă Hatrick Bar">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Hatrick Grill Cafe — Bar Promo</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s9 Hatrick Bar 2 -->
+              <div class="reel-carousel__item sr-card sr-d3">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/1ytSM32gG8w/maxresdefault.jpg" alt="Hatrick Grill Cafe — Bar Promo 2" class="thumb-media" loading="lazy" onerror="thumbFallback(this, '1ytSM32gG8w')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s9')" aria-label="Redă Hatrick Bar 2">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Hatrick Grill Cafe — Bar Promo 2</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s1 -->
+              <div class="reel-carousel__item sr-card sr-d4">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/FHxFj04c_IU/maxresdefault.jpg" alt="E.ON România — Casa Irisz" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'FHxFj04c_IU')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s1')" aria-label="Redă E.ON Casa Irisz">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">E.ON România — Casa Irisz</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s2 -->
+              <div class="reel-carousel__item sr-card sr-d5">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/DDviLorpjBE/maxresdefault.jpg" alt="Wildcabin — Halloween Promo" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'DDviLorpjBE')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s2')" aria-label="Redă Wildcabin Halloween">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Wildcabin — Halloween Promo</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s3 -->
+              <div class="reel-carousel__item sr-card sr-d6">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/x5MRVAr75mQ/maxresdefault.jpg" alt="ACS Rugby Cluj Junior — Baby Rugby" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'x5MRVAr75mQ')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s3')" aria-label="Redă Rugby Junior">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">ACS Rugby Cluj Junior — Baby Rugby</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s4 -->
+              <div class="reel-carousel__item sr-card sr-d7">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/4lBhKx7xd64/maxresdefault.jpg" alt="LovMonkey — Streetwear" class="thumb-media" loading="lazy" onerror="thumbFallback(this, '4lBhKx7xd64')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s4')" aria-label="Redă LovMonkey">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">LovMonkey — Streetwear</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s5 -->
+              <div class="reel-carousel__item sr-card sr-d8">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/jMhAJvW66tE/maxresdefault.jpg" alt="Rugby U Cluj — Echipament Nou" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'jMhAJvW66tE')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s5')" aria-label="Redă Rugby U Cluj">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Rugby U Cluj — Echipament Nou</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2023</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s6 -->
+              <div class="reel-carousel__item sr-card sr-d8">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/IZHfI_f-c60/maxresdefault.jpg" alt="dOpe Barbershop — Promo" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'IZHfI_f-c60')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s6')" aria-label="Redă dOpe Barbershop">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">dOpe Barbershop — Promo</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2023</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- ============ -->
+        <!-- RECLAME 16:9 -->
+        <!-- ============ -->
+        <div class="mb-14">
+          <div class="flex items-end justify-between gap-6 mb-6">
+            <h3 class="text-2xl md:text-3xl font-bold tracking-tight sr-title">
+              Reclame
+            </h3>
+            <p class="text-gray-400 text-sm hidden md:block">
+              Spoturi 16:9 + pachete cu cutdowns/Reels.
+            </p>
+          </div>
+
+          <div class="ads-stack">
+            <!-- DASH-OUT PACK (spot + 2 reels) -->
+            <article class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d1">
+              <div class="pack-media">
+                <!-- MAIN 16:9 -->
+                <button
+                  class="pack-main"
+                  onclick="openVideoModal('p1')"
+                  aria-label="Redă Dash-Out spot"
+                >
+                  <div class="thumb-16x9">
+                    <img
+                      src="https://i.ytimg.com/vi/6D5p-1RLIOM/maxresdefault.jpg"
+                      alt="Dash-Out — Spot Comercial"
+                      class="thumb-media"
+                      loading="lazy"
+                      onerror="thumbFallback(this, '6D5p-1RLIOM')"
+                    />
+                  </div>
+                  <span class="pack-play"><i class="fas fa-play"></i></span>
+                </button>
+
+                <!-- 2 REELS side-by-side -->
+                <div class="pack-reels">
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('dash_r1')"
+                    aria-label="Redă Dash-Out Reel 1"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/eFG3Knrt9oE/maxresdefault.jpg"
+                        alt="Dash-Out Reel 1"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, 'eFG3Knrt9oE')"
+                      />
+                    </div>
+                    <span class="pack-play sm"><i class="fas fa-play"></i></span>
+                  </button>
+
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('dash_r2')"
+                    aria-label="Redă Dash-Out Reel 2"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/M-tqqleNIjM/maxresdefault.jpg"
+                        alt="Dash-Out Reel 2"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, 'M-tqqleNIjM')"
+                      />
+                    </div>
+                    <span class="pack-play sm"><i class="fas fa-play"></i></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- ✅ CAPTION DEDESUBT (ca la QuixIT) -->
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">Dash-Out — Spot Comercial</h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Spot 16:9 + 2 cutdowns (Reels/Shorts) — adaptate pentru campanii Social Media.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold">Commercial</span>
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- QUIXIT (single spot) -->
+            <article class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d2">
+              <div class="pack-media pack-single">
+                <button
+                  class="pack-main"
+                  onclick="openVideoModal('p2')"
+                  aria-label="Redă QuixIT spot"
+                >
+                  <div class="thumb-16x9">
+                    <img
+                      src="https://i.ytimg.com/vi/UKWQM3v2gg4/maxresdefault.jpg"
+                      alt="QuixIT — Spot Comercial"
+                      class="thumb-media"
+                      loading="lazy"
+                      onerror="thumbFallback(this, 'UKWQM3v2gg4')"
+                    />
+                  </div>
+                  <span class="pack-play"><i class="fas fa-play"></i></span>
+                </button>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">QuixIT — Spot Comercial</h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Închirieri & trading de obiecte — scenariu amuzant, actori,
+                  locație.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold"
+                    >Commercial</span
+                  >
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- TESATURI PACK (spot + 2 reels) -->
+            <article class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d3">
+              <div class="pack-media">
+                <!-- MAIN 16:9 -->
+                <button
+                  class="pack-main"
+                  onclick="openVideoModal('p3')"
+                  aria-label="Redă Țesături Transilvănene spot"
+                >
+                  <div class="thumb-16x9">
+                    <img
+                      src="https://i.ytimg.com/vi/OO0Oy9CbsAA/maxresdefault.jpg"
+                      alt="Țesături Transilvănene — Fabrică Textile"
+                      class="thumb-media"
+                      loading="lazy"
+                      onerror="thumbFallback(this, 'OO0Oy9CbsAA')"
+                    />
+                  </div>
+                  <span class="pack-play"><i class="fas fa-play"></i></span>
+                </button>
+
+                <!-- 2 REELS side-by-side, same height as MAIN -->
+                <div class="pack-reels">
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('tes_r1')"
+                    aria-label="Redă Țesături Reel 1"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/_8Pgfr26aDA/maxresdefault.jpg"
+                        alt="Țesături Reel 1"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, '_8Pgfr26aDA')"
+                      />
+                    </div>
+                    <span class="pack-play sm"
+                      ><i class="fas fa-play"></i
+                    ></span>
+                  </button>
+
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('tes_r2')"
+                    aria-label="Redă Țesături Reel 2"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/cEMvlSaFwxE/maxresdefault.jpg"
+                        alt="Țesături Reel 2"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, 'cEMvlSaFwxE')"
+                      />
+                    </div>
+                    <span class="pack-play sm"
+                      ><i class="fas fa-play"></i
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">
+                  Țesături Transilvănene — Fabrică Textile
+                </h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Story din interiorul fabricii: proces, oameni, tradiție și
+                  calitate.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold"
+                    >Commercial</span
+                  >
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- =============== -->
+        <!-- MUSIC VIDEOS (16:9) -->
+        <!-- =============== -->
+        <div>
+          <div class="flex items-end justify-between gap-6 mb-6">
+            <h3 class="text-2xl md:text-3xl font-bold tracking-tight sr-title">
+              Music Videos
+            </h3>
+            <p class="text-gray-400 text-sm max-w-xl hidden md:block">
+              Clipuri muzicale — 16:9.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d1"
+            >
+              <div class="relative">
+                <div class="thumb-16x9">
+                  <img
+                    src="https://i.ytimg.com/vi/t094ZKl3Q1Y/maxresdefault.jpg"
+                    alt="Cyrcle Right — Music Video"
+                    class="thumb-media"
+                    loading="lazy"
+                    onerror="thumbFallback(this, 't094ZKl3Q1Y')"
+                  />
+                </div>
+                <button
+                  class="play-overlay"
+                  onclick="openVideoModal('mv1')"
+                  aria-label="Redă Cyrcle Right Music Video"
+                >
+                  <span class="play-rect"><i class="fas fa-play"></i></span>
+                </button>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">
+                  Cyrcle Right — Music Video
+                </h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Filmări în zone rurale, mai multe zile, look coerent + mesaj
+                  vizual.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold"
+                    >Music Video</span
+                  >
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d2"
+            >
+              <div class="relative">
+                <div class="thumb-16x9">
+                  <img
+                    src="https://i.ytimg.com/vi/_URpMDmJBgc/maxresdefault.jpg"
+                    alt="Cyrcle Right — Ceva Bun (Animated)"
+                    class="thumb-media"
+                    loading="lazy"
+                    onerror="thumbFallback(this, '_URpMDmJBgc')"
+                  />
+                </div>
+                <button
+                  class="play-overlay"
+                  onclick="openVideoModal('mv2')"
+                  aria-label="Redă Cyrcle Right — Ceva Bun"
+                >
+                  <span class="play-rect"><i class="fas fa-play"></i></span>
+                </button>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">
+                  Cyrcle Right — Ceva Bun
+                </h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Music video animat — vizual unic, creat integral prin animație.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold"
+                    >Animated Music Video</span
+                  >
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ABOUT / DESPRE -->
+    <section id="despre" class="py-20 bg-tl-dark section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div class="animate-slide-up">
+            <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4">
+              DESPRE <span class="gradient-text"> TrendLift </span>
+            </h2>
+
+            <p class="text-gray-300 mb-6">
+              Suntem o echipă de <b> 3 oameni </b>, orientată pe rezultate și
+              calitate cinematografică. Livrăm producție completă: de la idee și
+              scenariu, până la filmare, editare, VFX și livrare pentru
+              platformele potrivite.
+            </p>
+
+            <div class="bg-white/5 border border-white/10 rounded-xl p-5 mb-6">
+              <h3 class="text-lg font-bold mb-3">Echipa</h3>
+              <div class="space-y-4">
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-11 h-11 rounded-full bg-tl-purple/25 border border-tl-purple/40 flex items-center justify-center shrink-0"
+                  >
+                    <i class="fas fa-video text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <p class="font-bold">Roșu Valentin</p>
+                    <p class="text-gray-400 text-sm">
+                      Responsabil Producție Video (Cameraman, Editor, VFX
+                      Specialist)
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-11 h-11 rounded-full bg-tl-purple/25 border border-tl-purple/40 flex items-center justify-center shrink-0"
+                  >
+                    <i class="fas fa-pen-nib text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <p class="font-bold">Valean Ștefan</p>
+                    <p class="text-gray-400 text-sm">
+                      Responsabil Scenaristică, 1st AC și Social Media
+                      Management
+                    </p>
+                  </div>
+                </div>
+
+                <!-- ✅ Brianna -->
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-11 h-11 rounded-full bg-tl-purple/25 border border-tl-purple/40 flex items-center justify-center shrink-0"
+                  >
+                    <i class="fas fa-palette text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <p class="font-bold">Brianna Andrioni</p>
+                    <p class="text-gray-400 text-sm">
+                      Artist Grafic — Logo Design, Branding, postări grafice,
+                      thumbnails, identitate vizuală.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              class="px-8 py-3 bg-tl-orange hover:opacity-90 text-tl-white font-semibold rounded-xl transition-all duration-300"
+              onclick="scrollToSection('contact')"
+            >
+              CERE O OFERTĂ
+            </button>
+          </div>
+
+          <!-- About slider (nemodificat) -->
+          <div
+            id="aboutSlider"
+            class="tl-slider animate-slide-up"
+            data-path="images/slider_foto"
+            style="animation-delay: 0.12s"
+          >
+            <div class="tl-slider__stage">
+              <button
+                class="tl-slider__btn tl-slider__btn--prev"
+                type="button"
+                aria-label="Imaginea anterioară"
+              >
+                <i class="fas fa-chevron-left"></i>
+              </button>
+
+              <button
+                class="tl-slider__btn tl-slider__btn--next"
+                type="button"
+                aria-label="Imaginea următoare"
+              >
+                <i class="fas fa-chevron-right"></i>
+              </button>
+
+              <div class="tl-slider__dots" aria-label="Navigare slider"></div>
+            </div>
+
+            <div class="tl-slider__caption">
+              <h4 id="aboutSliderTitle" class="tl-slider__title">
+                Behind the scenes
+              </h4>
+              <p id="aboutSliderSub" class="tl-slider__sub">—</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICII -->
+    <section id="servicii" class="py-20 bg-tl-dark section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4 sr-title">
+            SERVICII <span class="gradient-text"> TrendLift </span>
+          </h2>
+          <p class="text-gray-400 max-w-2xl mx-auto sr sr-d1">
+            Pachete flexibile pentru YouTube, reclame, clipuri muzicale și
+            conținut pentru social media.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- ✅ Social media evidențiat -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 tl-service--highlight sr-card sr-d1"
+          >
+            <div
+              class="w-16 h-16 bg-tl-orange/15 border border-tl-orange/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-bullhorn text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Social Media & Ads</h3>
+            <p class="text-gray-400 mb-6">
+              Reels/Shorts/TikTok + reclame (Meta/TikTok) optimizate pe retenție:
+              hook, ritm, subtitrări, CTA.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Hook (0–2s) + structură clară </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Captions + formate 9:16 / 1:1 / 16:9 </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Varianta A/B + livrare pentru campanii </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Producție video -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d2"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-film text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Producție Video</h3>
+            <p class="text-gray-400 mb-6">
+              Concept, filmare, regie tehnică — look cinematic adaptat brandului.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Planificare & Shotlist </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Filmări & lumină </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Audio (după caz) </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Post -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d3"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-cut text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Post-producție</h3>
+            <p class="text-gray-400 mb-6">
+              Editare, color, sound design și formate pentru platformele potrivite.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Montaj & Color grading </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Subtitrări & grafică video </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Export multi-format (Reels/Ads/YouTube) </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- VFX -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d4"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-magic text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">VFX & Cleanup</h3>
+            <p class="text-gray-400 mb-6">
+              Stabilizare, cleanup, comp și efecte pentru un look premium.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Cleanup / remove objects </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Tracking & compositing </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Elemente/overlays pentru Ads </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ✅ Design/Branding -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d5"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-palette text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Design Grafic & Branding</h3>
+            <p class="text-gray-400 mb-6">
+              Logo, identitate vizuală, thumbnails, postări grafice și kit-uri de
+              brand.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Logo + guideline (culori, fonturi) </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Thumbnails YouTube (CTR) </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Templates pentru Social Media </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ✅ Web design -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d6"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-laptop-code text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Web Design & Site-uri</h3>
+            <p class="text-gray-400 mb-6">
+              Landing pages și site-uri de prezentare rapide, responsive și
+              optimizate.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Design UI modern (desktop + mobile) </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> Implementare + optimizare viteză </span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span> SEO de bază + tracking (GA) </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4 sr-title">
+              CONTACT <span class="gradient-text"> TrendLift </span>
+            </h2>
+            <p class="text-gray-400 sr sr-d1">
+              Scrie-ne și îți propunem o abordare clară + buget orientativ.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="sr sr-d1">
+              <h3 class="text-2xl font-bold mb-6">Date de contact</h3>
+
+              <div class="space-y-6">
+                <div class="flex items-start">
+                  <div
+                    class="w-12 h-12 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mr-4"
+                  >
+                    <i class="fas fa-envelope text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Email</h4>
+                    <p class="text-gray-400">contact@trendlift.marketing</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div
+                    class="w-12 h-12 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mr-4"
+                  >
+                    <i class="fas fa-phone-alt text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Telefon</h4>
+                    <p class="text-gray-400">
+                      +40 770 804 419<br />+40 722 656 211
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div
+                    class="w-12 h-12 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mr-4"
+                  >
+                    <i class="fas fa-map-marker-alt text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Locație</h4>
+                    <p class="text-gray-400">Cluj-Napoca</p>
+                    <p class="text-gray-500 text-sm mt-1">
+                      Ne deplasăm în toată țara și în afară.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-12">
+                <h4 class="text-xl font-bold mb-4">Urmărește-ne</h4>
+                <div class="flex space-x-4">
+                  <a
+                    href="https://www.instagram.com/trend_lift.ig/"
+                    target="_blank"
+                    rel="noopener"
+                    class="w-10 h-10 bg-tl-gray rounded-full flex items-center justify-center hover:bg-tl-purple/30 transition-colors"
+                    aria-label="Instagram"
+                  >
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                  <a
+                    href="https://www.youtube.com/@TrendLift-t4i"
+                    target="_blank"
+                    rel="noopener"
+                    class="w-10 h-10 bg-tl-gray rounded-full flex items-center justify-center hover:bg-tl-purple/30 transition-colors"
+                    aria-label="YouTube"
+                  >
+                    <i class="fab fa-youtube"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="sr sr-d3">
+              <h3 class="text-2xl font-bold mb-6">Trimite un mesaj</h3>
+
+              <form id="contactForm" class="space-y-4">
+                <!-- Tip client -->
+                <fieldset class="bg-white/5 border border-white/10 rounded-xl p-4">
+                  <legend class="text-sm font-semibold text-gray-200 px-1">
+                    Tip client
+                  </legend>
+
+                  <div class="mt-3 flex flex-col sm:flex-row gap-3">
+                    <label class="flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="entityType" value="pf" required checked />
+                      <span class="text-sm text-gray-200">Persoană fizică</span>
+                    </label>
+
+                    <label class="flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="entityType" value="pj" required />
+                      <span class="text-sm text-gray-200">Persoană juridică</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <!-- PF fields -->
+                <div data-entity="pf" class="space-y-4">
+                  <input
+                    class="contact-input w-full px-4 py-3 rounded-xl"
+                    type="text"
+                    name="pf_name"
+                    placeholder="Nume și prenume"
+                    autocomplete="name"
+                    required
+                    inputmode="text"
+                    maxlength="60"
+                    pattern="[A-Za-zĂÂÎȘȚăâîșț\s.'-]{2,60}"
+                    title="Numele trebuie să conțină doar litere și spații (minim 2 caractere)."
+                  />
+                </div>
+
+                <!-- PJ fields -->
+                <div data-entity="pj" class="space-y-4 hidden">
+                  <input
+                    class="contact-input w-full px-4 py-3 rounded-xl"
+                    type="text"
+                    name="pj_company"
+                    placeholder="Denumire firmă"
+                    autocomplete="organization"
+                    maxlength="80"
+                    required
+                    pattern="[A-Za-z0-9ĂÂÎȘȚăâîșț\s&.,'&quot;()\-]{2,80}"
+                    title="Denumirea trebuie să aibă minim 2 caractere (litere/cifre și simboluri uzuale)."
+                  />
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <input
+                      class="contact-input w-full px-4 py-3 rounded-xl"
+                      type="text"
+                      name="pj_cui"
+                      placeholder="CUI (doar cifre)"
+                      inputmode="numeric"
+                      maxlength="10"
+                      required
+                      pattern="\d{2,10}"
+                      title="CUI trebuie să conțină doar cifre (2–10)."
+                    />
+
+                    <input
+                      class="contact-input w-full px-4 py-3 rounded-xl"
+                      type="text"
+                      name="pj_regcom"
+                      placeholder="Nr. Reg. Comerțului (ex: J12/123/2024)"
+                      maxlength="20"
+                      required
+                      pattern="[A-Za-z]\d{1,2}/\d{1,6}/\d{4}"
+                      title="Format exemplu: J12/123/2024"
+                    />
+                  </div>
+
+                  <input
+                    class="contact-input w-full px-4 py-3 rounded-xl"
+                    type="text"
+                    name="pj_contact"
+                    placeholder="Persoană de contact"
+                    autocomplete="name"
+                    maxlength="60"
+                    required
+                    pattern="[A-Za-zĂÂÎȘȚăâîșț\s.'-]{2,60}"
+                    title="Numele trebuie să conțină doar litere și spații (minim 2 caractere)."
+                  />
+                </div>
+
+                <!-- Common fields -->
+                <!-- ✅ EMAIL: fără pattern (type=email e suficient) -->
+                <input
+                  class="contact-input w-full px-4 py-3 rounded-xl"
+                  type="email"
+                  name="email"
+                  placeholder="adresa@mail.com"
+                  autocomplete="email"
+                  required
+                  inputmode="email"
+                  maxlength="120"
+                  title="Introdu un email valid (ex: exemplu@mail.com)."
+                />
+
+                <!-- ✅ PHONE: pattern corect pentru mobil RO -->
+                <input
+                  class="contact-input w-full px-4 py-3 rounded-xl"
+                  type="tel"
+                  name="phone"
+                  placeholder="Telefon"
+                  autocomplete="tel"
+                  required
+                  inputmode="tel"
+                  maxlength="20"
+                  pattern="\+?4?0\s?7\d{2}[\s.\-]?\d{3}[\s.\-]?\d{3}"
+                  title="Telefon invalid. Exemplu: +40 770 804 419"
+                />
+
+                <input
+                  class="contact-input w-full px-4 py-3 rounded-xl"
+                  type="text"
+                  name="subject"
+                  placeholder="Subiect (opțional)"
+                  maxlength="80"
+                />
+
+                <textarea
+                  class="contact-input w-full px-4 py-3 rounded-xl min-h-[140px]"
+                  name="message"
+                  placeholder="Mesaj"
+                  required
+                  minlength="20"
+                  maxlength="2000"
+                ></textarea>
+
+                <!-- Honeypot anti-spam (invizibil) -->
+                <div class="hp-field" aria-hidden="true">
+                  <label>Website</label>
+                  <input type="text" name="website" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <!-- Anti-bot timing -->
+                <input type="hidden" name="form_started" id="formStarted" value="" />
+
+                <label class="flex items-start gap-3 text-sm text-gray-300">
+                  <input type="checkbox" name="consent" required class="mt-1" />
+                  <span>
+                    Sunt de acord cu prelucrarea datelor conform
+                    <button
+                      type="button"
+                      class="underline hover:text-tl-orange"
+                      onclick="openLegalModal('privacy')"
+                    >
+                      Politicii de Confidențialitate
+                    </button>
+                    .
+                  </span>
+                </label>
+
+                <button
+                  class="w-full px-8 py-3 bg-tl-orange hover:opacity-90 text-tl-white font-semibold rounded-xl transition-all duration-300"
+                  type="submit"
+                >
+                  TRIMITE MESAJUL
+                </button>
+
+                <div id="formStatus" class="hidden text-sm px-4 py-3 rounded-xl text-center"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ✅ FOOTER + LEGAL + COOKIES -->
+    <footer class="py-14 border-t border-tl-gray/30">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <div>
+            <div class="mb-4">
+              <img
+                src="Logo 8.png"
+                alt="TrendLift Logo"
+                class="h-8 w-auto"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Producție video, post-producție și conținut pentru Social Media.
+              Livrăm servicii (nu produse fizice) — proiectele și livrabilele se
+              stabilesc contractual.
+            </p>
+
+            <div class="mt-5 text-sm text-gray-400">
+              <p>
+                <span class="text-gray-300 font-semibold">Email:</span>
+                contact@trendlift.marketing
+              </p>
+              <p class="mt-1">
+                <span class="text-gray-300 font-semibold">Telefon:</span>
+                +40 770 804 419 • +40 722 656 211
+              </p>
+              <p class="mt-1">
+                <span class="text-gray-300 font-semibold">Locație:</span>
+                Cluj-Napoca
+                <span class="text-gray-500">
+                  (ne deplasăm în toată țara și în afară)</span
+                >
+              </p>
+            </div>
+
+            <div class="flex items-center gap-4 mt-5">
+              <a
+                href="https://www.instagram.com/trend_lift.ig/"
+                target="_blank"
+                rel="noopener"
+                class="text-gray-400 hover:text-tl-orange transition-colors"
+                aria-label="Instagram TrendLift"
+              >
+                <i class="fab fa-instagram text-xl"></i>
+              </a>
+              <a
+                href="https://www.youtube.com/@TrendLift-t4i"
+                target="_blank"
+                rel="noopener"
+                class="text-gray-400 hover:text-tl-orange transition-colors"
+                aria-label="YouTube TrendLift"
+              >
+                <i class="fab fa-youtube text-xl"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-bold mb-4">Informații</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a href="#despre" class="text-gray-300 hover:text-tl-orange"
+                  >Despre Noi</a
+                >
+              </li>
+              <li>
+                <button
+                  class="text-gray-300 hover:text-tl-orange"
+                  onclick="openLegalModal('terms')"
+                >
+                  Termeni și Condiții
+                </button>
+              </li>
+              <li>
+                <button
+                  class="text-gray-300 hover:text-tl-orange"
+                  onclick="openLegalModal('privacy')"
+                >
+                  Politica de Confidențialitate
+                </button>
+              </li>
+              <li>
+                <button
+                  class="text-gray-300 hover:text-tl-orange"
+                  onclick="openLegalModal('cookies')"
+                >
+                  Politica de Cookies
+                </button>
+              </li>
+              <li>
+                <a href="#contact" class="text-gray-300 hover:text-tl-orange"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+
+            <div class="mt-6">
+              <h5 class="text-sm font-bold text-gray-200 mb-2">
+                Soluționare alternativă / online
+              </h5>
+              <div class="flex flex-wrap gap-3 mt-2">
+                <a
+                  href="https://anpc.ro/ce-este-sal/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <img
+                    src="assets/anpc-sal.png"
+                    alt="ANPC — SAL"
+                    style="height: 50px; width: auto; border-radius: 6px;"
+                  />
+                </a>
+                <a
+                  href="https://ec.europa.eu/consumers/odr"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <img
+                    src="assets/anpc-sol.png"
+                    alt="Comisia Europeană — SOL / ODR"
+                    style="height: 50px; width: auto; border-radius: 6px;"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-bold mb-4">Contact rapid</h4>
+            <p class="text-gray-500 text-sm mb-4">
+              Pentru o ofertă: trimite un mesaj din formular sau scrie direct pe
+              email.
+            </p>
+
+            <button
+              class="inline-flex items-center gap-2 text-sm text-gray-300 hover:text-tl-orange"
+              onclick="scrollToTop()"
+            >
+              Înapoi sus <span aria-hidden="true">↑</span>
+            </button>
+
+            <div class="mt-8 text-gray-500 text-xs leading-relaxed">
+              © <span id="year"></span> TrendLift. Toate drepturile rezervate.
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cookie banner -->
+    <div
+      id="cookieBanner"
+      class="cookie-banner cookie-hidden"
+      role="dialog"
+      aria-live="polite"
+      aria-label="Cookie notice"
+    >
+      <div class="cookie-inner">
+        <p class="text-sm text-gray-200 leading-relaxed">
+          Folosim cookies pentru funcționalități esențiale și pentru a înțelege
+          performanța site-ului. Poți citi detalii în
+          <button
+            class="underline hover:text-tl-orange"
+            type="button"
+            onclick="openLegalModal('cookies')"
+          >
+            Politica de Cookies
+          </button>
+          .
+        </p>
+        <div class="cookie-actions">
+          <button
+            class="cookie-btn cookie-btn--ghost"
+            type="button"
+            onclick="declineCookies()"
+          >
+            Respinge
+          </button>
+          <button class="cookie-btn" type="button" onclick="acceptCookies()">
+            Accept
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Legal modal -->
+    <div id="legalModal" class="modal-hidden fixed inset-0 z-[999]">
+      <div class="modal-backdrop" onclick="closeLegalModal()"></div>
+
+      <div
+        class="legal-wrap"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="legalTitle"
+      >
+        <div class="legal-panel">
+          <div class="legal-header">
+            <h4 id="legalTitle" class="legal-title">Legal</h4>
+            <button
+              class="modal-close"
+              aria-label="Închide"
+              onclick="closeLegalModal()"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="legal-body">
+            <div id="legalContent" class="legal-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video Modal (YouTube embed) -->
+    <div id="videoModal" class="modal-hidden fixed inset-0 z-[999]">
+      <div id="videoBackdrop" class="modal-backdrop"></div>
+
+      <div
+        class="modal-wrap"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="videoTitle"
+      >
+        <div class="modal-panel">
+          <div class="modal-header">
+            <div class="modal-kicker">
+              <span class="modal-dot"></span>
+              <span class="modal-label">PROJECT</span>
+            </div>
+
+            <div class="modal-title-row">
+              <h4 id="videoTitle" class="modal-title">Proiect</h4>
+
+              <button id="closeModalBtn" class="modal-close" aria-label="Închide">
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="modal-body">
+            <div class="modal-grid">
+              <div class="modal-video-col">
+                <div class="modal-video-frame">
+                  <iframe
+                    id="modalPlayer"
+                    class="modal-iframe"
+                    src=""
+                    title="Video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+
+                <div class="modal-tags" id="modalTags"></div>
+              </div>
+
+              <div class="modal-info-col">
+                <p id="videoLongDesc" class="modal-desc"></p>
+
+                <div class="modal-meta">
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Locații</span>
+                    <span id="videoLocations" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Actori</span>
+                    <span id="videoActors" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Client</span>
+                    <span id="videoClient" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Livrabile</span>
+                    <span id="videoDeliverables" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">An</span>
+                    <span id="videoYear" class="modal-meta-value"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,1614 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <base target="_self" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrendLift | Professional Video Production</title>
+    <meta
+      name="description"
+      content="TrendLift — Professional video production: YouTube, cinematic ads, music videos, short films and Social Media content."
+    />
+    <meta
+      name="keywords"
+      content="video production, videography, video editor, VFX, cinematic ads, youtube, music videos, short films, social media"
+    />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://trendlift.marketing/en/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://trendlift.marketing/en/" />
+    <meta property="og:title" content="TrendLift | Professional Video Production" />
+    <meta property="og:description" content="TrendLift — Professional video production: YouTube, cinematic ads, music videos, short films and Social Media content." />
+    <meta property="og:image" content="https://trendlift.marketing/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:locale:alternate" content="ro_RO" />
+    <meta property="og:site_name" content="TrendLift" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TrendLift | Professional Video Production" />
+    <meta name="twitter:description" content="TrendLift — Professional video production: YouTube, cinematic ads, music videos, short films and Social Media content." />
+    <meta name="twitter:image" content="https://trendlift.marketing/og-image.jpg" />
+
+    <!-- Hreflang - spune Google ca exista doua versiuni lingvistice -->
+    <link rel="alternate" hreflang="ro" href="https://trendlift.marketing/" />
+    <link rel="alternate" hreflang="en-GB" href="https://trendlift.marketing/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://trendlift.marketing/en/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/Logo 8.png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Firebase (COMPAT) - ORDER MATTERS -->
+    <script defer src="/__/firebase/12.8.0/firebase-app-compat.js"></script>
+    <script defer src="/__/firebase/12.8.0/firebase-storage-compat.js"></script>
+    <script defer src="/__/firebase/12.8.0/firebase-analytics-compat.js"></script>
+    <script defer src="/__/firebase/12.8.0/firebase-performance-compat.js"></script>
+
+    <!-- Firebase init (Hosting auto-config) -->
+    <script defer src="/__/firebase/init.js"></script>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- app.js (după init) -->
+    <script defer src="app.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "tl-black": "#0a0a0a",
+              "tl-gray": "#1a1a1a",
+              "tl-dark": "#121212",
+              "tl-purple": "#7853a0",
+              "tl-orange": "#d88f1d",
+              "tl-white": "#ffffff",
+            },
+            fontFamily: {
+              montserrat: ["Montserrat", "sans-serif"],
+            },
+            animation: {
+              "fade-in": "fadeIn 1s ease-in-out",
+              "slide-up": "slideUp 0.8s ease-out",
+            },
+            keyframes: {
+              fadeIn: { "0%": { opacity: "0" }, "100%": { opacity: "1" } },
+              slideUp: {
+                "0%": { transform: "translateY(20px)", opacity: "0" },
+                "100%": { transform: "translateY(0)", opacity: "1" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://trendlift.marketing/#organization",
+          "name": "TrendLift",
+          "url": "https://trendlift.marketing/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://trendlift.marketing/Logo%208.png"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+44-749-381-1853",
+            "contactType": "customer service",
+            "availableLanguage": ["English", "Romanian"]
+          },
+          "areaServed": "GB",
+          "sameAs": [
+            "https://www.instagram.com/trendlift.we",
+            "https://www.tiktok.com/@trendlift.we"
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://trendlift.marketing/en/#service",
+          "name": "TrendLift — Professional Video Production",
+          "description": "Professional video production: cinematic ads, music videos, short films and Social Media content (Reels, TikTok, Shorts). Based in the UK.",
+          "url": "https://trendlift.marketing/en/",
+          "provider": { "@id": "https://trendlift.marketing/#organization" },
+          "areaServed": "GB",
+          "serviceType": "Video Production",
+          "offers": [
+            { "@type": "Offer", "name": "Social Media & Ads", "priceCurrency": "GBP" },
+            { "@type": "Offer", "name": "Video Production", "priceCurrency": "GBP" },
+            { "@type": "Offer", "name": "Post-production & Editing", "priceCurrency": "GBP" },
+            { "@type": "Offer", "name": "Music Video", "priceCurrency": "GBP" }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://trendlift.marketing/en/#webpage",
+          "url": "https://trendlift.marketing/en/",
+          "name": "TrendLift | Professional Video Production",
+          "description": "TrendLift — Professional video production: YouTube, cinematic ads, music videos, short films and Social Media content.",
+          "inLanguage": "en-GB",
+          "isPartOf": { "@id": "https://trendlift.marketing/#organization" }
+        }
+      ]
+    }
+    </script>
+  </head>
+
+  <body class="bg-tl-black text-tl-white">
+    <!-- Navigation -->
+    <nav
+      class="fixed w-full z-50 bg-tl-black/90 backdrop-blur-sm py-4 border-b border-tl-gray/30"
+    >
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="flex justify-between items-center">
+          <a
+            href="#acasa"
+            class="flex items-center gap-3"
+            onclick="event.preventDefault(); scrollToTop();"
+            aria-label="TrendLift — Home"
+          >
+            <img
+              src="../Logo 8.png"
+              alt="TrendLift Logo"
+              class="h-9 w-auto"
+              onerror="this.style.display = 'none'"
+            />
+          </a>
+
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="#acasa"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('acasa');"
+              >HOME</a
+            >
+            <a
+              href="#portofoliu"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('portofoliu');"
+              >PORTFOLIO</a
+            >
+            <a
+              href="#despre"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('despre');"
+              >ABOUT</a
+            >
+            <a
+              href="#servicii"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('servicii');"
+              >SERVICES</a
+            >
+            <a
+              href="#contact"
+              class="nav-link text-sm font-medium hover:text-tl-orange transition-colors"
+              onclick="event.preventDefault(); scrollToSection('contact');"
+              >CONTACT</a
+            >
+            <div class="flex items-center gap-1 border border-white/15 rounded-full overflow-hidden text-xs font-semibold">
+              <a href="/" class="px-3 py-1 text-gray-400 hover:text-tl-orange transition-colors" title="Romanian version">RO</a>
+              <span class="px-3 py-1 bg-white/10 text-white">EN</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3 md:hidden">
+            <div class="flex items-center gap-0 border border-white/15 rounded-full overflow-hidden text-xs font-semibold">
+              <a href="/" class="px-3 py-1 text-gray-400 hover:text-tl-orange transition-colors">RO</a>
+              <span class="px-3 py-1 bg-white/10 text-white">EN</span>
+            </div>
+            <button
+              id="menuBtn"
+              class="text-tl-white hover:text-tl-orange"
+              aria-label="Open menu"
+              aria-controls="mobileMenu"
+              aria-expanded="false"
+            >
+              <i class="fas fa-bars text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="md:hidden modal-hidden">
+        <div class="border-t border-tl-gray/30 mt-4">
+          <div class="container mx-auto px-4 py-4 space-y-3">
+            <a
+              href="#acasa"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('acasa'); closeMobileMenu();"
+              >HOME</a
+            >
+            <a
+              href="#portofoliu"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('portofoliu'); closeMobileMenu();"
+              >PORTFOLIO</a
+            >
+            <a
+              href="#despre"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('despre'); closeMobileMenu();"
+              >ABOUT</a
+            >
+            <a
+              href="#servicii"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('servicii'); closeMobileMenu();"
+              >SERVICES</a
+            >
+            <a
+              href="#contact"
+              class="block py-2 text-sm font-medium hover:text-tl-orange"
+              onclick="event.preventDefault(); scrollToSection('contact'); closeMobileMenu();"
+              >CONTACT</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="acasa"
+      class="hero-video relative min-h-[100svh] overflow-hidden"
+    >
+      <div class="hero-base" aria-hidden="true"></div>
+      <canvas id="heroShapes" class="hero-shapes" aria-hidden="true"></canvas>
+      <div class="absolute inset-0 hero-overlay"></div>
+      <div class="absolute inset-0 hero-noise pointer-events-none"></div>
+
+      <div class="relative z-10 min-h-[100svh] flex items-center">
+        <div class="container mx-auto px-4 md:px-8">
+          <div class="mx-auto max-w-3xl text-center animate-fade-in">
+            <h1
+              class="hero-title text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-playfair font-bold mb-6 leading-snug"
+            >
+              Professional Video
+              <span class="hero-accent block mt-2 md:mt-3">PRODUCTION</span>
+            </h1>
+
+            <p
+              class="text-base sm:text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed"
+            >
+              We are <b>TrendLift</b> — we produce video content for
+              <b>Social Media</b>, <b>cinematic ads</b>, <b>music videos</b>,
+              <b>YouTube</b> and <b>short films</b>.
+            </p>
+
+            <div class="hero-cta-text">
+              <button
+                class="cta-link cta-primary"
+                onclick="scrollToSection('portofoliu')"
+              >
+                VIEW PORTFOLIO
+              </button>
+
+              <button
+                class="cta-link cta-secondary"
+                onclick="scrollToSection('contact')"
+              >
+                GET A QUOTE
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce"
+      >
+        <a
+          href="#portofoliu"
+          onclick="event.preventDefault(); scrollToSection('portofoliu');"
+          aria-label="Scroll to portfolio"
+        >
+          <i
+            class="fas fa-chevron-down text-2xl text-tl-white/70 hover:text-tl-orange transition-colors"
+          ></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portofoliu" class="py-20 section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16 animate-slide-up">
+          <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4 sr-title">
+            PORTFOLIO
+            <span class="simple-text"> TrendLift </span>
+          </h2>
+          <p class="text-gray-400 max-w-2xl mx-auto sr sr-d1">
+            Selection of projects: Reels (9:16), Ads (16:9) and Music Videos.
+          </p>
+        </div>
+
+        <!-- SOCIAL MEDIA (9:16) -->
+        <div class="mb-14">
+          <div class="flex items-end justify-between gap-6 mb-6">
+            <h3 class="text-2xl md:text-3xl font-bold tracking-tight sr-title">
+              Social Media
+            </h3>
+            <div class="flex items-center gap-3">
+              <p class="text-gray-400 text-sm max-w-xl hidden md:block mr-4">
+                Reels / TikTok / Shorts — vertical 9:16 format.
+              </p>
+              <button class="reel-carousel__btn" id="reelPrev" aria-label="Previous reels">
+                <i class="fas fa-chevron-left"></i>
+              </button>
+              <button class="reel-carousel__btn" id="reelNext" aria-label="Next reels">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="reel-carousel" id="reelCarousel">
+            <div class="reel-carousel__track" id="reelTrack">
+
+              <!-- s0 TrendLift Promo -->
+              <div class="reel-carousel__item sr-card sr-d1">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/Uyt8wKeGG1Y/maxresdefault.jpg" alt="TrendLift — Services Promo (3D Animation After Effects)" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'Uyt8wKeGG1Y')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s0')" aria-label="Play TrendLift Promo">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">TrendLift — Services Promo</h4>
+                    <p class="text-gray-400 text-xs">3D Animation • After Effects • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s7 Hatrick Lava Cake -->
+              <div class="reel-carousel__item sr-card sr-d1">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/_kytOaQdhTs/maxresdefault.jpg" alt="Hatrick Grill Cafe — Lava Cake" class="thumb-media" loading="lazy" onerror="thumbFallback(this, '_kytOaQdhTs')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s7')" aria-label="Play Hatrick Lava Cake">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Hatrick Grill Cafe — Lava Cake</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s8 Hatrick Bar -->
+              <div class="reel-carousel__item sr-card sr-d2">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/lG-PNS-fitk/maxresdefault.jpg" alt="Hatrick Grill Cafe — Bar Promo" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'lG-PNS-fitk')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s8')" aria-label="Play Hatrick Bar">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Hatrick Grill Cafe — Bar Promo</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s9 Hatrick Bar 2 -->
+              <div class="reel-carousel__item sr-card sr-d3">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/1ytSM32gG8w/maxresdefault.jpg" alt="Hatrick Grill Cafe — Bar Promo 2" class="thumb-media" loading="lazy" onerror="thumbFallback(this, '1ytSM32gG8w')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s9')" aria-label="Play Hatrick Bar 2">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Hatrick Grill Cafe — Bar Promo 2</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2025</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s1 -->
+              <div class="reel-carousel__item sr-card sr-d4">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/FHxFj04c_IU/maxresdefault.jpg" alt="E.ON — Casa Irisz" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'FHxFj04c_IU')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s1')" aria-label="Play E.ON Casa Irisz">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">E.ON — Casa Irisz</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s2 -->
+              <div class="reel-carousel__item sr-card sr-d5">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/DDviLorpjBE/maxresdefault.jpg" alt="Wildcabin — Halloween Promo" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'DDviLorpjBE')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s2')" aria-label="Play Wildcabin Halloween">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Wildcabin — Halloween Promo</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s3 -->
+              <div class="reel-carousel__item sr-card sr-d6">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/x5MRVAr75mQ/maxresdefault.jpg" alt="ACS Rugby Cluj Junior — Baby Rugby" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'x5MRVAr75mQ')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s3')" aria-label="Play Rugby Junior">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">ACS Rugby Cluj Junior — Baby Rugby</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s4 -->
+              <div class="reel-carousel__item sr-card sr-d7">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/4lBhKx7xd64/maxresdefault.jpg" alt="LovMonkey — Streetwear" class="thumb-media" loading="lazy" onerror="thumbFallback(this, '4lBhKx7xd64')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s4')" aria-label="Play LovMonkey">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">LovMonkey — Streetwear</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2024</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s5 -->
+              <div class="reel-carousel__item sr-card sr-d8">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/jMhAJvW66tE/maxresdefault.jpg" alt="Rugby U Cluj — New Kit" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'jMhAJvW66tE')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s5')" aria-label="Play Rugby U Cluj">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">Rugby U Cluj — New Kit Reveal</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2023</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- s6 -->
+              <div class="reel-carousel__item sr-card sr-d8">
+                <div class="project-card project-vertical bg-tl-gray rounded-lg overflow-hidden">
+                  <div class="relative">
+                    <div class="thumb-9x16">
+                      <img src="https://i.ytimg.com/vi/IZHfI_f-c60/maxresdefault.jpg" alt="dOpe Barbershop — Promo" class="thumb-media" loading="lazy" onerror="thumbFallback(this, 'IZHfI_f-c60')" />
+                    </div>
+                    <button class="play-overlay" onclick="openVideoModal('s6')" aria-label="Play dOpe Barbershop">
+                      <span class="play-rect"><i class="fas fa-play"></i></span>
+                    </button>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="text-sm font-bold mb-1">dOpe Barbershop — Promo</h4>
+                    <p class="text-gray-400 text-xs">Reel • 2023</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- ADS 16:9 -->
+        <div class="mb-14">
+          <div class="flex items-end justify-between gap-6 mb-6">
+            <h3 class="text-2xl md:text-3xl font-bold tracking-tight sr-title">
+              Ads
+            </h3>
+            <p class="text-gray-400 text-sm hidden md:block">
+              16:9 spots + cutdowns/Reels packages.
+            </p>
+          </div>
+
+          <div class="ads-stack">
+            <!-- DASH-OUT PACK (spot + 2 reels) -->
+            <article class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d1">
+              <div class="pack-media">
+                <button
+                  class="pack-main"
+                  onclick="openVideoModal('p1')"
+                  aria-label="Play Dash-Out spot"
+                >
+                  <div class="thumb-16x9">
+                    <img
+                      src="https://i.ytimg.com/vi/6D5p-1RLIOM/maxresdefault.jpg"
+                      alt="Dash-Out — Commercial Spot"
+                      class="thumb-media"
+                      loading="lazy"
+                      onerror="thumbFallback(this, '6D5p-1RLIOM')"
+                    />
+                  </div>
+                  <span class="pack-play"><i class="fas fa-play"></i></span>
+                </button>
+
+                <div class="pack-reels">
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('dash_r1')"
+                    aria-label="Play Dash-Out Reel 1"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/eFG3Knrt9oE/maxresdefault.jpg"
+                        alt="Dash-Out Reel 1"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, 'eFG3Knrt9oE')"
+                      />
+                    </div>
+                    <span class="pack-play sm"><i class="fas fa-play"></i></span>
+                  </button>
+
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('dash_r2')"
+                    aria-label="Play Dash-Out Reel 2"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/M-tqqleNIjM/maxresdefault.jpg"
+                        alt="Dash-Out Reel 2"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, 'M-tqqleNIjM')"
+                      />
+                    </div>
+                    <span class="pack-play sm"><i class="fas fa-play"></i></span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">Dash-Out — Commercial Spot</h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  16:9 spot + 2 cutdowns (Reels/Shorts) — adapted for Social Media campaigns.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold">Commercial</span>
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- QUIXIT (single spot) -->
+            <article class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d2">
+              <div class="pack-media pack-single">
+                <button
+                  class="pack-main"
+                  onclick="openVideoModal('p2')"
+                  aria-label="Play QuixIT spot"
+                >
+                  <div class="thumb-16x9">
+                    <img
+                      src="https://i.ytimg.com/vi/UKWQM3v2gg4/maxresdefault.jpg"
+                      alt="QuixIT — Commercial Spot"
+                      class="thumb-media"
+                      loading="lazy"
+                      onerror="thumbFallback(this, 'UKWQM3v2gg4')"
+                    />
+                  </div>
+                  <span class="pack-play"><i class="fas fa-play"></i></span>
+                </button>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">QuixIT — Commercial Spot</h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Rental & trading app — scripted, with actors and a humorous storyline.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold">Commercial</span>
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- TRANSYLVANIAN TEXTILES PACK (spot + 2 reels) -->
+            <article class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d3">
+              <div class="pack-media">
+                <button
+                  class="pack-main"
+                  onclick="openVideoModal('p3')"
+                  aria-label="Play Transylvanian Textiles spot"
+                >
+                  <div class="thumb-16x9">
+                    <img
+                      src="https://i.ytimg.com/vi/OO0Oy9CbsAA/maxresdefault.jpg"
+                      alt="Transylvanian Textiles — Textile Factory"
+                      class="thumb-media"
+                      loading="lazy"
+                      onerror="thumbFallback(this, 'OO0Oy9CbsAA')"
+                    />
+                  </div>
+                  <span class="pack-play"><i class="fas fa-play"></i></span>
+                </button>
+
+                <div class="pack-reels">
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('tes_r1')"
+                    aria-label="Play Transylvanian Textiles Reel 1"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/_8Pgfr26aDA/maxresdefault.jpg"
+                        alt="Transylvanian Textiles Reel 1"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, '_8Pgfr26aDA')"
+                      />
+                    </div>
+                    <span class="pack-play sm"><i class="fas fa-play"></i></span>
+                  </button>
+
+                  <button
+                    class="pack-reel"
+                    onclick="openVideoModal('tes_r2')"
+                    aria-label="Play Transylvanian Textiles Reel 2"
+                  >
+                    <div class="thumb-9x16">
+                      <img
+                        src="https://i.ytimg.com/vi/cEMvlSaFwxE/maxresdefault.jpg"
+                        alt="Transylvanian Textiles Reel 2"
+                        class="thumb-media"
+                        loading="lazy"
+                        onerror="thumbFallback(this, 'cEMvlSaFwxE')"
+                      />
+                    </div>
+                    <span class="pack-play sm"><i class="fas fa-play"></i></span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">
+                  Transylvanian Textiles — Textile Factory
+                </h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Inside the factory: process, people, tradition and quality.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold">Commercial</span>
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- MUSIC VIDEOS (16:9) -->
+        <div>
+          <div class="flex items-end justify-between gap-6 mb-6">
+            <h3 class="text-2xl md:text-3xl font-bold tracking-tight sr-title">
+              Music Videos
+            </h3>
+            <p class="text-gray-400 text-sm max-w-xl hidden md:block">
+              Music videos — 16:9.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d1"
+            >
+              <div class="relative">
+                <div class="thumb-16x9">
+                  <img
+                    src="https://i.ytimg.com/vi/t094ZKl3Q1Y/maxresdefault.jpg"
+                    alt="Cyrcle Right — Music Video"
+                    class="thumb-media"
+                    loading="lazy"
+                    onerror="thumbFallback(this, 't094ZKl3Q1Y')"
+                  />
+                </div>
+                <button
+                  class="play-overlay"
+                  onclick="openVideoModal('mv1')"
+                  aria-label="Play Cyrcle Right Music Video"
+                >
+                  <span class="play-rect"><i class="fas fa-play"></i></span>
+                </button>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">Cyrcle Right — Music Video</h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Multi-day shoot across rural locations — coherent look and visual storytelling.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold">Music Video</span>
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="project-card bg-tl-gray rounded-lg overflow-hidden sr-card sr-d2"
+            >
+              <div class="relative">
+                <div class="thumb-16x9">
+                  <img
+                    src="https://i.ytimg.com/vi/_URpMDmJBgc/maxresdefault.jpg"
+                    alt="Cyrcle Right — Ceva Bun (Animated)"
+                    class="thumb-media"
+                    loading="lazy"
+                    onerror="thumbFallback(this, '_URpMDmJBgc')"
+                  />
+                </div>
+                <button
+                  class="play-overlay"
+                  onclick="openVideoModal('mv2')"
+                  aria-label="Play Cyrcle Right — Ceva Bun"
+                >
+                  <span class="play-rect"><i class="fas fa-play"></i></span>
+                </button>
+              </div>
+
+              <div class="p-6">
+                <h4 class="text-xl font-bold mb-2">Cyrcle Right — Ceva Bun</h4>
+                <p class="text-gray-400 text-sm mb-4">
+                  Animated music video — unique visual, created entirely through animation.
+                </p>
+                <div class="flex justify-between items-center">
+                  <span class="text-tl-orange text-sm font-semibold">Animated Music Video</span>
+                  <span class="text-gray-500 text-sm">2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ABOUT -->
+    <section id="despre" class="py-20 bg-tl-dark section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div class="sr sr-d1">
+            <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4 sr-title">
+              ABOUT <span class="gradient-text"> TrendLift </span>
+            </h2>
+
+            <p class="text-gray-300 mb-6">
+              We are a team of <b>3 people</b>, focused on results and cinematic quality. We deliver full production: from concept and script, through filming, editing, VFX and delivery for the right platforms.
+            </p>
+
+            <div class="bg-white/5 border border-white/10 rounded-xl p-5 mb-6">
+              <h3 class="text-lg font-bold mb-3">The Team</h3>
+              <div class="space-y-4">
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-full bg-tl-purple/25 border border-tl-purple/40 flex items-center justify-center shrink-0">
+                    <i class="fas fa-video text-tl-orange"></i>
+                  </div>
+                  <div>
+                    <p class="font-bold">Valentin Roșu</p>
+                    <p class="text-gray-400 text-sm">Video Production Lead — Cameraman, Editor, VFX Specialist</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-full bg-tl-purple/25 border border-tl-purple/40 flex items-center justify-center shrink-0">
+                    <i class="fas fa-pen-nib text-tl-orange"></i>
+                  </div>
+                  <div>
+                    <p class="font-bold">Ștefan Valean</p>
+                    <p class="text-gray-400 text-sm">Scriptwriting, 1st AC & Social Media Management</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-full bg-tl-purple/25 border border-tl-purple/40 flex items-center justify-center shrink-0">
+                    <i class="fas fa-palette text-tl-orange"></i>
+                  </div>
+                  <div>
+                    <p class="font-bold">Brianna Andrioni</p>
+                    <p class="text-gray-400 text-sm">Graphic Artist — Logo Design, Branding, thumbnails, visual identity.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              class="px-8 py-3 bg-tl-orange hover:opacity-90 text-tl-white font-semibold rounded-xl transition-all duration-300"
+              onclick="scrollToSection('contact')"
+            >
+              GET A QUOTE
+            </button>
+          </div>
+
+          <!-- BTS Photo Slider -->
+          <div
+            id="aboutSlider"
+            class="tl-slider sr sr-d2"
+            data-path="images/slider_foto"
+          >
+            <div class="tl-slider__stage">
+              <button class="tl-slider__btn tl-slider__btn--prev" type="button" aria-label="Previous image">
+                <i class="fas fa-chevron-left"></i>
+              </button>
+              <button class="tl-slider__btn tl-slider__btn--next" type="button" aria-label="Next image">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+              <div class="tl-slider__dots" aria-label="Slider navigation"></div>
+            </div>
+            <div class="tl-slider__caption">
+              <h4 id="aboutSliderTitle" class="tl-slider__title">Behind the scenes</h4>
+              <p id="aboutSliderSub" class="tl-slider__sub">—</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- SERVICES -->
+    <section id="servicii" class="py-20 bg-tl-dark section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4 sr-title">
+            SERVICES <span class="gradient-text"> TrendLift </span>
+          </h2>
+          <p class="text-gray-400 max-w-2xl mx-auto sr sr-d1">
+            Flexible packages for YouTube, ads, music videos and social media content.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Social media highlight -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 tl-service--highlight sr-card sr-d1"
+          >
+            <div
+              class="w-16 h-16 bg-tl-orange/15 border border-tl-orange/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-bullhorn text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Social Media & Ads</h3>
+            <p class="text-gray-400 mb-6">
+              Reels/Shorts/TikTok + ads (Meta/TikTok) optimised for retention: hook, pacing, captions, CTA.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Hook (0–2s) + clear structure</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Captions + formats 9:16 / 1:1 / 16:9</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>A/B variants + campaign-ready delivery</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Video Production -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d2"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-film text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Video Production</h3>
+            <p class="text-gray-400 mb-6">
+              Concept, filming, technical direction — cinematic look tailored to your brand.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Planning & shotlist</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Filming & lighting</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Audio (where applicable)</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Post-production -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d3"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-cut text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Post-Production</h3>
+            <p class="text-gray-400 mb-6">
+              Editing, colour grading, sound design and multi-platform export.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Editing & colour grading</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Captions & motion graphics</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Multi-format export (Reels/Ads/YouTube)</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- VFX -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d4"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-magic text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">VFX & Cleanup</h3>
+            <p class="text-gray-400 mb-6">
+              Stabilisation, cleanup, compositing and effects for a premium look.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Cleanup / object removal</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Tracking & compositing</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Elements / overlays for Ads</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Graphic Design -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d5"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-palette text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Graphic Design & Branding</h3>
+            <p class="text-gray-400 mb-6">
+              Logo, visual identity, thumbnails, social media graphics and brand kits.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Logo + brand guidelines (colours, fonts)</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>YouTube thumbnails (CTR-optimised)</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Social Media templates</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Web Design -->
+          <div
+            class="bg-tl-gray/60 p-8 border-b border-white/5 hover:bg-tl-gray transition-all duration-300 sr-card sr-d6"
+            style="animation-delay: 0.25s"
+          >
+            <div
+              class="w-16 h-16 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-laptop-code text-tl-orange text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Web Design & Websites</h3>
+            <p class="text-gray-400 mb-6">
+              Fast, responsive and optimised landing pages and presentation websites.
+            </p>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Modern UI design (desktop + mobile)</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Build + speed optimisation</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-tl-orange mr-2"> </i>
+                <span>Basic SEO + tracking (GA)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 section-fade">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4 sr-title">
+              CONTACT <span class="gradient-text"> TrendLift </span>
+            </h2>
+            <p class="text-gray-400 sr sr-d1">
+              Get in touch and we'll come back with a clear approach and an estimated budget.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="animate-slide-up">
+              <h3 class="text-2xl font-bold mb-6">Contact details</h3>
+
+              <div class="space-y-6">
+                <div class="flex items-start">
+                  <div
+                    class="w-12 h-12 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mr-4"
+                  >
+                    <i class="fas fa-envelope text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Email</h4>
+                    <p class="text-gray-400">contact@trendlift.marketing</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div
+                    class="w-12 h-12 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mr-4"
+                  >
+                    <i class="fas fa-phone-alt text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Phone</h4>
+                    <p class="text-gray-400">+44 749 381 1853</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div
+                    class="w-12 h-12 bg-tl-purple/25 border border-tl-purple/40 rounded-full flex items-center justify-center mr-4"
+                  >
+                    <i class="fas fa-map-marker-alt text-tl-orange"> </i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold mb-1">Location</h4>
+                    <p class="text-gray-400">Based in the UK</p>
+                    <p class="text-gray-500 text-sm mt-1">
+                      We travel for projects.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-12">
+                <h4 class="text-xl font-bold mb-4">Follow us</h4>
+                <div class="flex space-x-4">
+                  <a
+                    href="https://www.instagram.com/trend_lift.ig/"
+                    target="_blank"
+                    rel="noopener"
+                    class="w-10 h-10 bg-tl-gray rounded-full flex items-center justify-center hover:bg-tl-purple/30 transition-colors"
+                    aria-label="Instagram"
+                  >
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                  <a
+                    href="https://www.youtube.com/@TrendLift-t4i"
+                    target="_blank"
+                    rel="noopener"
+                    class="w-10 h-10 bg-tl-gray rounded-full flex items-center justify-center hover:bg-tl-purple/30 transition-colors"
+                    aria-label="YouTube"
+                  >
+                    <i class="fab fa-youtube"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="animate-slide-up" style="animation-delay: 0.15s">
+              <h3 class="text-2xl font-bold mb-6">Send a message</h3>
+
+              <form id="contactForm" class="space-y-4">
+                <!-- Client type -->
+                <fieldset class="bg-white/5 border border-white/10 rounded-xl p-4">
+                  <legend class="text-sm font-semibold text-gray-200 px-1">
+                    Client type
+                  </legend>
+
+                  <div class="mt-3 flex flex-col sm:flex-row gap-3">
+                    <label class="flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="entityType" value="individual" required checked />
+                      <span class="text-sm text-gray-200">Individual</span>
+                    </label>
+
+                    <label class="flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="entityType" value="business" required />
+                      <span class="text-sm text-gray-200">Business</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <!-- Individual fields -->
+                <div data-entity="individual" class="space-y-4">
+                  <input
+                    class="contact-input w-full px-4 py-3 rounded-xl"
+                    type="text"
+                    name="pf_name"
+                    placeholder="Full name"
+                    autocomplete="name"
+                    required
+                    inputmode="text"
+                    maxlength="60"
+                    pattern="[A-Za-z\s.'\-]{2,60}"
+                    title="Name must contain only letters and spaces (min 2 characters)."
+                  />
+                </div>
+
+                <!-- Business fields -->
+                <div data-entity="business" class="space-y-4 hidden">
+                  <input
+                    class="contact-input w-full px-4 py-3 rounded-xl"
+                    type="text"
+                    name="pj_company"
+                    placeholder="Company name"
+                    autocomplete="organization"
+                    maxlength="80"
+                    required
+                    pattern="[A-Za-z0-9\s&.,'&quot;()\-]{2,80}"
+                    title="Company name must be at least 2 characters."
+                  />
+
+                  <input
+                    class="contact-input w-full px-4 py-3 rounded-xl"
+                    type="text"
+                    name="pj_contact"
+                    placeholder="Contact person"
+                    autocomplete="name"
+                    maxlength="60"
+                    required
+                    pattern="[A-Za-z\s.'\-]{2,60}"
+                    title="Name must contain only letters and spaces (min 2 characters)."
+                  />
+                </div>
+
+                <!-- Common fields -->
+                <input
+                  class="contact-input w-full px-4 py-3 rounded-xl"
+                  type="email"
+                  name="email"
+                  placeholder="your@email.com"
+                  autocomplete="email"
+                  required
+                  inputmode="email"
+                  maxlength="120"
+                  title="Please enter a valid email address."
+                />
+
+                <input
+                  class="contact-input w-full px-4 py-3 rounded-xl"
+                  type="tel"
+                  name="phone"
+                  placeholder="Phone"
+                  autocomplete="tel"
+                  required
+                  inputmode="tel"
+                  maxlength="20"
+                  pattern="\+?[\d\s.\-]{7,20}"
+                  title="Invalid phone number. Example: +44 749 381 1853"
+                />
+
+                <input
+                  class="contact-input w-full px-4 py-3 rounded-xl"
+                  type="text"
+                  name="subject"
+                  placeholder="Subject (optional)"
+                  maxlength="80"
+                />
+
+                <textarea
+                  class="contact-input w-full px-4 py-3 rounded-xl min-h-[140px]"
+                  name="message"
+                  placeholder="Message"
+                  required
+                  minlength="20"
+                  maxlength="2000"
+                ></textarea>
+
+                <!-- Honeypot anti-spam -->
+                <div class="hp-field" aria-hidden="true">
+                  <label>Website</label>
+                  <input type="text" name="website" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <!-- Anti-bot timing -->
+                <input type="hidden" name="form_started" id="formStarted" value="" />
+
+                <label class="flex items-start gap-3 text-sm text-gray-300">
+                  <input type="checkbox" name="consent" required class="mt-1" />
+                  <span>
+                    I agree to the processing of my data in accordance with the
+                    <button
+                      type="button"
+                      class="underline hover:text-tl-orange"
+                      onclick="openLegalModal('privacy')"
+                    >
+                      Privacy Policy
+                    </button>
+                    .
+                  </span>
+                </label>
+
+                <button
+                  id="submitBtn"
+                  class="w-full px-8 py-3 bg-tl-orange hover:opacity-90 text-tl-white font-semibold rounded-xl transition-all duration-300"
+                  type="submit"
+                >
+                  SEND MESSAGE
+                </button>
+
+                <div id="formStatus" class="hidden text-sm px-4 py-3 rounded-xl text-center"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-14 border-t border-tl-gray/30">
+      <div class="container mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <div>
+            <div class="mb-4">
+              <img
+                src="../Logo 8.png"
+                alt="TrendLift Logo"
+                class="h-8 w-auto"
+                onerror="this.style.display='none'"
+              />
+            </div>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Video production, post-production and social media content.
+              We deliver services (not physical products) — projects and deliverables are agreed contractually.
+            </p>
+
+            <div class="mt-5 text-sm text-gray-400">
+              <p>
+                <span class="text-gray-300 font-semibold">Email:</span>
+                contact@trendlift.marketing
+              </p>
+              <p class="mt-1">
+                <span class="text-gray-300 font-semibold">Phone:</span>
+                +44 749 381 1853
+              </p>
+              <p class="mt-1">
+                <span class="text-gray-300 font-semibold">Location:</span>
+                Based in the UK
+                <span class="text-gray-500"> (we travel for projects)</span>
+              </p>
+            </div>
+
+            <div class="flex items-center gap-4 mt-5">
+              <a
+                href="https://www.instagram.com/trend_lift.ig/"
+                target="_blank"
+                rel="noopener"
+                class="text-gray-400 hover:text-tl-orange transition-colors"
+                aria-label="Instagram TrendLift"
+              >
+                <i class="fab fa-instagram text-xl"></i>
+              </a>
+              <a
+                href="https://www.youtube.com/@TrendLift-t4i"
+                target="_blank"
+                rel="noopener"
+                class="text-gray-400 hover:text-tl-orange transition-colors"
+                aria-label="YouTube TrendLift"
+              >
+                <i class="fab fa-youtube text-xl"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-bold mb-4">Information</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <button
+                  class="text-gray-300 hover:text-tl-orange"
+                  onclick="openLegalModal('terms')"
+                >
+                  Terms &amp; Conditions
+                </button>
+              </li>
+              <li>
+                <button
+                  class="text-gray-300 hover:text-tl-orange"
+                  onclick="openLegalModal('privacy')"
+                >
+                  Privacy Policy
+                </button>
+              </li>
+              <li>
+                <button
+                  class="text-gray-300 hover:text-tl-orange"
+                  onclick="openLegalModal('cookies')"
+                >
+                  Cookie Policy
+                </button>
+              </li>
+              <li>
+                <a href="#contact" class="text-gray-300 hover:text-tl-orange">Contact</a>
+              </li>
+            </ul>
+
+            <div class="mt-6">
+              <h5 class="text-sm font-bold text-gray-200 mb-2">
+                Consumer dispute resolution
+              </h5>
+              <ul class="space-y-2 text-sm mt-2">
+                <li>
+                  <a
+                    href="https://www.tradingstandards.uk/"
+                    target="_blank"
+                    rel="noopener"
+                    class="text-gray-400 hover:text-tl-orange transition-colors underline"
+                  >
+                    Trading Standards
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.ombudsman-services.org/"
+                    target="_blank"
+                    rel="noopener"
+                    class="text-gray-400 hover:text-tl-orange transition-colors underline"
+                  >
+                    Ombudsman Services
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-bold mb-4">Quick contact</h4>
+            <p class="text-gray-500 text-sm mb-4">
+              For a quote: send a message via the form or email us directly.
+            </p>
+
+            <button
+              class="inline-flex items-center gap-2 text-sm text-gray-300 hover:text-tl-orange"
+              onclick="scrollToTop()"
+            >
+              Back to top <span aria-hidden="true">↑</span>
+            </button>
+
+            <div class="mt-8 text-gray-500 text-xs leading-relaxed">
+              © <span id="year"></span> TrendLift. All rights reserved.
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cookie banner -->
+    <div
+      id="cookieBanner"
+      class="cookie-banner cookie-hidden"
+      role="dialog"
+      aria-live="polite"
+      aria-label="Cookie notice"
+    >
+      <div class="cookie-inner">
+        <p class="text-sm text-gray-200 leading-relaxed">
+          We use cookies for essential functionality and to understand site performance. Read more in our
+          <button
+            class="underline hover:text-tl-orange"
+            type="button"
+            onclick="openLegalModal('cookies')"
+          >
+            Cookie Policy
+          </button>
+          .
+        </p>
+        <div class="cookie-actions">
+          <button
+            class="cookie-btn cookie-btn--ghost"
+            type="button"
+            onclick="declineCookies()"
+          >
+            Decline
+          </button>
+          <button class="cookie-btn" type="button" onclick="acceptCookies()">
+            Accept
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Legal modal -->
+    <div id="legalModal" class="modal-hidden fixed inset-0 z-[999]">
+      <div class="modal-backdrop" onclick="closeLegalModal()"></div>
+
+      <div
+        class="legal-wrap"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="legalTitle"
+      >
+        <div class="legal-panel">
+          <div class="legal-header">
+            <h4 id="legalTitle" class="legal-title">Legal</h4>
+            <button
+              class="modal-close"
+              aria-label="Close"
+              onclick="closeLegalModal()"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="legal-body">
+            <div id="legalContent" class="legal-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video Modal (YouTube embed) -->
+    <div id="videoModal" class="modal-hidden fixed inset-0 z-[999]">
+      <div id="videoBackdrop" class="modal-backdrop"></div>
+
+      <div
+        class="modal-wrap"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="videoTitle"
+      >
+        <div class="modal-panel">
+          <div class="modal-header">
+            <div class="modal-kicker">
+              <span class="modal-dot"></span>
+              <span class="modal-label">PROJECT</span>
+            </div>
+
+            <div class="modal-title-row">
+              <h4 id="videoTitle" class="modal-title">Project</h4>
+              <button id="closeModalBtn" class="modal-close" aria-label="Close">
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="modal-body">
+            <div class="modal-grid">
+              <div class="modal-video-col">
+                <div class="modal-video-frame">
+                  <iframe
+                    id="modalPlayer"
+                    class="modal-iframe"
+                    src=""
+                    title="Video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+
+                <div class="modal-tags" id="modalTags"></div>
+              </div>
+
+              <div class="modal-info-col">
+                <p id="videoLongDesc" class="modal-desc"></p>
+
+                <div class="modal-meta">
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Location</span>
+                    <span id="videoLocations" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Cast / Talent</span>
+                    <span id="videoActors" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Client</span>
+                    <span id="videoClient" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Deliverables</span>
+                    <span id="videoDeliverables" class="modal-meta-value"></span>
+                  </div>
+                  <div class="modal-meta-row">
+                    <span class="modal-meta-label">Year</span>
+                    <span id="videoYear" class="modal-meta-value"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer"></div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
